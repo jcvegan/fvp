@@ -315,7 +315,7 @@ services:
     networks:
       - fvp
   gotenberg:
-    image: docker.io/gotenberg/gotenberg:8.25
+    image: docker.io/gotenberg/gotenberg:8.40
     restart: unless-stopped
     hostname: gotenberg
     container_name: gotenberg
