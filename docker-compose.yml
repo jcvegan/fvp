@@ -121,7 +121,7 @@ services:
       - ./data/paperless/export:/usr/src/paperless/export
       - ./data/paperless/consume:/usr/src/paperless/consume
   mealie:
-    image: ghcr.io/mealie-recipes/mealie:v3.9.2 # 
+    image: ghcr.io/mealie-recipes/mealie:v3.33.0 # 
     container_name: mealie
     hostname: mealie
     restart: always
