@@ -184,7 +184,7 @@ services:
     networks:
       - fvp
   db:
-    image: docker.io/library/postgres:18-alpine
+    image: docker.io/library/postgres:19-alpine
     restart: unless-stopped
     hostname: db
     container_name: databases
